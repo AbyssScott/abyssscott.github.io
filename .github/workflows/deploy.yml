@@ -43,6 +43,8 @@ jobs:
         uses: actions/upload-pages-artifact@v5
         with:
           path: './_build/html'
+      - name: Wait for artifact availability
+        run: sleep 30
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
