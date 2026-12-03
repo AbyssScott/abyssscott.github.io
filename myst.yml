@@ -13,7 +13,9 @@ project:
     - file: project_1/steam_analysis.ipynb
       title: "Project 1 — Steam RPG Analysis"
     - file: project_2/project_2.ipynb
-      title: "Project 2 — GTA V Player Engagement"
+      title: "Project 2 — NYC Probation Case Closings"
+    - file: project_3/project_3.ipynb
+      title: "Project 3 — GTA V Player Engagement"
     - file: lecture_16_example.ipynb
     
 site:

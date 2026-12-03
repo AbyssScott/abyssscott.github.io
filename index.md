@@ -8,11 +8,17 @@ An exploratory analysis of Steam RPG games released between 2015 and 2024, exami
 
 **[Read Project 1](project_1/steam_analysis.ipynb)**
 
-## Project 2 — Keeping GTA V Alive: Vehicle Releases and Player Engagement
+## Project 2 — NYC Probation Case Closings
+
+An exploratory analysis of adult and juvenile probation case closings in New York City between 2016 and 2026, comparing changes in case closing counts, reasons for closure, and early discharge rates among closed cases.
+
+**[Read Project 2](project_2/project_2.ipynb)**
+
+## Project 3 — Keeping GTA V Alive: Vehicle Releases and Player Engagement
 
 An exploratory analysis of GTA Online content updates between 2015 and 2024, examining the relationship between vehicle releases and average concurrent player counts and growth on Steam.
 
-**[Read Project 2](project_2/project_2.ipynb)**
+**[Read Project 3](project_3/project_3.ipynb)**
 
 ## Other Work
 
